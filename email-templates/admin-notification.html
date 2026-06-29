@@ -1,0 +1,168 @@
+<!--
+EmailJS Admin Notification Template
+Recommended Subject:
+{{subject}}
+
+Recommended variables:
+{{subject}}
+{{request_type}}
+{{customer_name}}
+{{customer_email}}
+{{customer_phone}}
+{{reply_to}}
+{{message}}
+{{event_type}}
+{{event_date}}
+{{guests}}
+{{selected_package}}
+{{notes}}
+{{source_page}}
+{{menu_summary}}
+-->
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{subject}}</title>
+  </head>
+  <body style="margin:0;padding:0;background-color:#f5f1e8;font-family:'Tahoma','Arial',sans-serif;color:#1a1a1a;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#f5f1e8;margin:0;padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:720px;background-color:#0d0d0d;border-radius:24px;overflow:hidden;">
+            <tr>
+              <td style="padding:0;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background:linear-gradient(135deg,#d4af37,#f2d77b);">
+                  <tr>
+                    <td style="padding:28px 32px;text-align:right;">
+                      <div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#2c2411;font-weight:700;">Qasr Tayiba</div>
+                      <h1 style="margin:10px 0 0;font-size:28px;line-height:1.35;color:#111111;">{{subject}}</h1>
+                      <p style="margin:10px 0 0;font-size:15px;line-height:1.8;color:#2a210d;">
+                        تم استلام طلب جديد من الموقع، والتفاصيل الكاملة موضحة أدناه بشكل منظم وسهل للمراجعة.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:28px 24px 10px;background-color:#0d0d0d;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#141414;border:1px solid #2b2b2b;border-radius:20px;">
+                  <tr>
+                    <td style="padding:22px 22px 10px;text-align:right;">
+                      <div style="font-size:13px;color:#d4af37;font-weight:700;margin-bottom:14px;">بيانات الطلب</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:0 22px 22px;">
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;width:34%;">نوع الطلب</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;font-weight:600;">{{request_type}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">اسم العميل</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;font-weight:600;">{{customer_name}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">البريد الإلكتروني</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;font-weight:600;">{{customer_email}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">رقم الجوال</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;font-weight:600;">{{customer_phone}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">الرد على</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;font-weight:600;">{{reply_to}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;font-size:14px;color:#9f9f9f;">الصفحة</td>
+                          <td style="padding:10px 0;font-size:15px;color:#ffffff;font-weight:600;">{{source_page}}</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:14px 24px 10px;background-color:#0d0d0d;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#141414;border:1px solid #2b2b2b;border-radius:20px;">
+                  <tr>
+                    <td style="padding:22px 22px 10px;text-align:right;">
+                      <div style="font-size:13px;color:#d4af37;font-weight:700;margin-bottom:14px;">تفاصيل المناسبة أو الطلب</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:0 22px 22px;">
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;width:34%;">نوع المناسبة</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;">{{event_type}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">تاريخ المناسبة</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;">{{event_date}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">عدد الضيوف</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;">{{guests}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:14px;color:#9f9f9f;">الباقة المختارة</td>
+                          <td style="padding:10px 0;border-bottom:1px solid #232323;font-size:15px;color:#ffffff;">{{selected_package}}</td>
+                        </tr>
+                        <tr>
+                          <td style="padding:10px 0;font-size:14px;color:#9f9f9f;">ملاحظات مختصرة</td>
+                          <td style="padding:10px 0;font-size:15px;color:#ffffff;">{{notes}}</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:14px 24px 28px;background-color:#0d0d0d;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#141414;border:1px solid #2b2b2b;border-radius:20px;">
+                  <tr>
+                    <td style="padding:22px 22px 14px;text-align:right;">
+                      <div style="font-size:13px;color:#d4af37;font-weight:700;margin-bottom:14px;">محتوى الرسالة</div>
+                      <div style="background-color:#0b0b0b;border:1px solid #232323;border-radius:16px;padding:18px 18px 0;">
+                        <pre style="margin:0;white-space:pre-wrap;word-break:break-word;font-family:'Tahoma','Arial',sans-serif;font-size:14px;line-height:1.9;color:#f2f2f2;">{{message}}</pre>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:0 22px 22px;text-align:right;">
+                      <p style="margin:0;font-size:12px;line-height:1.8;color:#8d8d8d;">
+                        إذا كان هذا الطلب قادمًا من سلة المنيو، فغالبًا ستجد التفاصيل الكاملة أيضًا داخل:
+                        <br />
+                        {{menu_summary}}
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:0 24px 28px;background-color:#0d0d0d;text-align:center;">
+                <p style="margin:0;font-size:12px;line-height:1.8;color:#7f7f7f;">
+                  قاعة طيبة
+                  <br />
+                  رسالة إشعار واردة من الموقع
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
