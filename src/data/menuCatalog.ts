@@ -1,4 +1,4 @@
-﻿import { getLocale } from '../lib/locale';
+import { getLocale } from '../lib/locale';
 
 export type LocalizedText = {
   ar: string;

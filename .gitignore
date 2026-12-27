@@ -13,3 +13,21 @@ pnpm-debug.log*
 
 .DS_Store
 Thumbs.db
+
+# Publication hygiene
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.output/
+.workspace/
+.kilo/
+.sites-runtime/
+private/
+outputs/
+*.log
+*.keystore
+*.p12
+*.pem
